@@ -32,6 +32,8 @@
   section h2{font-size:clamp(1.5rem,4vw,2.2rem);font-weight:900;margin-top:.6rem}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:2.5rem}
   .cell{background:#fff;padding:2rem}
+  .cell img{width:calc(100% + 4rem);margin:-2rem -2rem 1.2rem;height:160px;object-fit:cover;display:block}
+  .cell{overflow:hidden}
   .cell .num{font-family:"Inter",sans-serif;font-weight:800;color:var(--accent);font-size:.8rem}
   .cell h3{margin-top:.6rem;font-size:1.05rem;font-weight:700}
   .cell p{margin-top:.6rem;font-size:.85rem;color:var(--gray)}
@@ -70,15 +72,16 @@
   </div>
 </div>
 
+<img src="../images/hero.jpg" alt="パンの仕込み" style="display:block;width:100%;max-height:420px;object-fit:cover">
 <section id="bread">
   <div class="wrap">
     <p class="label">Bread</p>
     <h2>ラインナップ</h2>
     <div class="grid">
-      <div class="cell"><p class="num">01 / BEST SELLER</p><h3>くるみこしあんクリームチーズ</h3><p>くるみ生地にこしあんとクリームチーズ。週末は100個売れる日もある看板商品。</p></div>
-      <div class="cell"><p class="num">02</p><h3>食パン</h3><p>しっとり、毎日の定番。トーストでも生でも。</p></div>
-      <div class="cell"><p class="num">03</p><h3>バゲット</h3><p>パリッと香ばしく。食事に合わせて。</p></div>
-      <div class="cell"><p class="num">04</p><h3>パン福袋</h3><p>閉店前のお得なセット。ロスを減らして、お得においしく。</p></div>
+      <div class="cell"><img src="../images/kurumi.jpg" alt="くるみこしあんクリームチーズ"><p class="num">01 / BEST SELLER</p><h3>くるみこしあんクリームチーズ</h3><p>くるみ生地にこしあんとクリームチーズ。週末は100個売れる日もある看板商品。</p></div>
+      <div class="cell"><img src="../images/shokupan.jpg" alt="食パン"><p class="num">02</p><h3>食パン</h3><p>しっとり、毎日の定番。トーストでも生でも。</p></div>
+      <div class="cell"><img src="../images/sozai.jpg" alt="お惣菜パン"><p class="num">03</p><h3>お惣菜パン</h3><p>ウインナーやチーズ、おかず系も焼きたてで。</p></div>
+      <div class="cell"><img src="../images/cookie.jpg" alt="焼き菓子"><p class="num">04</p><h3>焼き菓子・クッキー</h3><p>おやつや手土産に。パンと一緒にどうぞ。</p></div>
     </div>
   </div>
 </section>
