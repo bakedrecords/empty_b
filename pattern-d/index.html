@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boulangerie BASSE｜フォトグリッド</title>
+<meta name="description" content="Boulangerie BASSE。写真で見る、東京・京成小岩のパン屋。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#ffffff;--ink:#141414;--gray:#777;--line:#ececec;--accent:#c2411b}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",sans-serif;line-height:1.8}
+  a{color:inherit;text-decoration:none}
+  header{padding:2.2rem 1.5rem 1.6rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:baseline;justify-content:space-between;max-width:1300px;margin:0 auto}
+  .logo{font-family:"Inter",sans-serif;font-weight:900;font-size:1.35rem;letter-spacing:.02em}
+  .logo em{font-style:normal;color:var(--accent)}
+  header p{font-size:.8rem;color:var(--gray)}
+  /* mosaic grid front */
+  .mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:180px;gap:6px;max-width:1300px;margin:0 auto;padding:0 1rem}
+  .mosaic a{position:relative;overflow:hidden;display:block}
+  .mosaic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+  .mosaic a:hover img{transform:scale(1.05)}
+  .mosaic .cap{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(0,0,0,.65));color:#fff;font-size:.8rem;font-weight:700;padding:1.6rem .8rem .6rem}
+  .w2{grid-column:span 2}.h2{grid-row:span 2}
+  @media(max-width:760px){.mosaic{grid-template-columns:repeat(2,1fr);grid-auto-rows:140px}}
+  /* about band */
+  .band{background:#111;color:#eee;margin-top:4rem;padding:4.5rem 1.5rem}
+  .band .in{max-width:900px;margin:0 auto;display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:center}
+  @media(max-width:760px){.band .in{grid-template-columns:1fr}}
+  .band .big{font-family:"Inter",sans-serif;font-weight:900;font-size:clamp(2.4rem,7vw,4rem);line-height:1.1}
+  .band .big span{color:var(--accent)}
+  .band p{color:#bbb;font-size:.93rem;max-width:30em}
+  /* access */
+  .access{max-width:1300px;margin:0 auto;padding:4.5rem 1.5rem}
+  .access h2{font-family:"Inter",sans-serif;font-weight:900;font-size:1.8rem}
+  .acc-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:2.5rem;margin-top:2rem}
+  @media(max-width:760px){.acc-grid{grid-template-columns:1fr}}
+  table{width:100%;border-collapse:collapse;font-size:.92rem}
+  th,td{padding:.85rem .4rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  th{width:7.5em;white-space:nowrap;color:var(--accent)}
+  td a{font-weight:700;color:var(--accent)}
+  .map iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+  footer{border-top:1px solid var(--line);padding:2rem;text-align:center;font-size:.78rem;color:var(--gray)}
+</style>
+</head>
+<body>
+<a href="../" style="position:fixed;bottom:16px;left:16px;z-index:99;background:rgba(20,20,20,.8);color:#fff;font-size:12px;padding:8px 14px;border-radius:999px;text-decoration:none;font-family:sans-serif">← 7案一覧へ</a>
+
+<header>
+  <div>
+    <div class="logo">Boulangerie BASSE<em>.</em></div>
+    <p>東京・京成小岩のパン屋｜水〜土 11:00–18:30</p>
+  </div>
+  <p><a href="#access" style="font-weight:700;color:var(--accent)">アクセス ↓</a></p>
+</header>
+
+<div class="mosaic">
+  <a class="w2 h2" href="#"><img src="../images/kurumi.jpg" alt=""><span class="cap">くるみこしあんクリームチーズ｜看板商品</span></a>
+  <a href="#"><img src="../images/g1.jpg" alt=""><span class="cap">チョコチップスコーン</span></a>
+  <a href="#"><img src="../images/shokupan.jpg" alt=""><span class="cap">レーズン食パン</span></a>
+  <a href="#"><img src="../images/quiche.jpg" alt=""><span class="cap">キッシュ</span></a>
+  <a href="#"><img src="../images/tart.jpg" alt=""><span class="cap">ベリーのタルト</span></a>
+  <a class="w2" href="#"><img src="../images/baguette.jpg" alt=""><span class="cap">ハード系</span></a>
+  <a href="#"><img src="../images/g2.jpg" alt=""><span class="cap">あんぱん</span></a>
+  <a href="#"><img src="../images/sozai.jpg" alt=""><span class="cap">お惣菜パン</span></a>
+  <a class="w2" href="#"><img src="../images/hero.jpg" alt=""><span class="cap">毎日、店内で焼いています</span></a>
+  <a href="#"><img src="../images/g4.jpg" alt=""><span class="cap">フォカッチャ</span></a>
+  <a href="#"><img src="../images/g3.jpg" alt=""><span class="cap">クロワッサン</span></a>
+  <a class="w2" href="#"><img src="../images/g5.jpg" alt=""><span class="cap">ショーケース</span></a>
+  <a href="#"><img src="../images/g6.jpg" alt=""><span class="cap">仕込みの様子</span></a>
+  <a href="#"><img src="../images/g2.jpg" alt=""><span class="cap">おやきいも</span></a>
+</div>
+
+<div class="band">
+  <div class="in">
+    <div class="big">SINCE<br><span>2013</span></div>
+    <div>
+      <p>小岩の路地裏で生まれて、いまは京成小岩駅から徒歩30秒。くるみ生地にこしあんとクリームチーズを包んだ看板商品は、週末100個売れる日もある自称・小岩名物です。</p>
+      <p style="margin-top:1rem">店主はバンドマン。パンもライブも、全力で。</p>
+    </div>
+  </div>
+</div>
+
+<section id="access" class="access">
+  <h2>ACCESS</h2>
+  <div class="acc-grid">
+    <div>
+      <table>
+        <tr><th>店名</th><td>Boulangerie BASSE（ブーランジェリー バース）</td></tr>
+        <tr><th>住所</th><td>東京都江戸川区北小岩2-9-3<br>（京成小岩駅 徒歩30秒）</td></tr>
+        <tr><th>営業時間</th><td>11:00 〜 18:30</td></tr>
+        <tr><th>定休日</th><td>日・月・火曜日</td></tr>
+        <tr><th>電話</th><td>03-6875-8150</td></tr>
+        <tr><th>Instagram</th><td><a href="https://www.instagram.com/boulangeriebasse/" target="_blank" rel="noopener">@boulangeriebasse</a></td></tr>
+      </table>
+      <img src="../images/store.jpg" alt="店舗外観" style="width:100%;margin-top:1.5rem;display:block">
+    </div>
+    <div class="map">
+      <iframe src="https://www.google.com/maps?q=東京都江戸川区北小岩2-9-3&output=embed" loading="lazy" allowfullscreen title="Boulangerie BASSE 地図"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>© Boulangerie BASSE</footer>
+</body>
+</html>
